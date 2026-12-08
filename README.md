@@ -1,2 +1,2 @@
 # simulate-merge-conflict
-Understanding and simulating merge conflicts
+[branch: main] Understanding and simulating merge conflicts
