@@ -1,2 +1,1 @@
-# simulate-merge-conflict
-[branch: main] Understanding and simulating merge conflicts
+[branch: feat-purpose-conflict] Understanding and simulating merge conflicts
